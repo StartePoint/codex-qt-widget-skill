@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qt Widgets C++"
+  short_description: "C++/Qt Widgets 桌面项目开发、调试与代码审查"
+  default_prompt: "用于 C++ 与 Qt Widgets 桌面程序的实现、调试、重构约束控制与验证，优先保持 QWidget/QDialog/QMainWindow 架构并做最小必要修改。"
