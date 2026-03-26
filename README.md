@@ -39,7 +39,7 @@
 
 ```bash
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo YOUR_NAME/codex-qt-skills \
+  --repo StartePoint/codex-qt-widget-skill \
   --path qt-widgets-cpp
 ```
 
@@ -49,7 +49,7 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
 
 ```bash
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --url https://github.com/YOUR_NAME/codex-qt-skills/tree/main/qt-widgets-cpp
+  --url https://github.com/StartePoint/codex-qt-widget-skill/tree/main/qt-widgets-cpp
 ```
 
 安装后重启 Codex。
@@ -77,7 +77,7 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
 ## 仓库结构
 
 ```text
-codex-qt-skills/
+codex-qt-widget-skill/
 ├── README.md
 └── qt-widgets-cpp/
     ├── SKILL.md
