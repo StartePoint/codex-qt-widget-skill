@@ -29,6 +29,12 @@
 
 ## 安装
 
+这个 skill 默认不会出现在官方 `find-skill` / curated 列表里，因为该列表通常只覆盖 `openai/skills` 中收录的 skill。
+
+如果你是从个人 GitHub 仓库发布这个 skill，其他人仍然可以直接安装。
+
+### 方式 1：按 GitHub 仓库路径安装
+
 使用 Codex 自带的 `skill-installer`：
 
 ```bash
@@ -36,6 +42,8 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
   --repo YOUR_NAME/codex-qt-skills \
   --path qt-widgets-cpp
 ```
+
+### 方式 2：按 GitHub URL 安装
 
 或者使用 GitHub URL：
 
@@ -45,6 +53,12 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
 ```
 
 安装后重启 Codex。
+
+### 关于 `find-skill`
+
+- 如果你把它发布在个人仓库，默认不会被官方 `find-skill` 列表自动发现
+- 但只要知道仓库地址，仍然可以正常安装和使用
+- 如果未来希望它能直接出现在官方列表里，通常需要被收录到官方 skill 索引中
 
 ## 使用示例
 
